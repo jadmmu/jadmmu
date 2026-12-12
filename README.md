@@ -1,8 +1,9 @@
+
 <div align="center">
 
 # Hello, I'm Jad
 
-### Mathematics | Physics | Computer Science
+### Engineering | Mathematics | Philosophy | Computer Science
 
 *"Read Euler, read Euler, he is the master of us all."*
 — Pierre-Simon Laplace
@@ -13,30 +14,40 @@
 
 ## About Me
 
-I'm an undergraduate mathematics student at **Youngstown State University** interested in problems at the intersection of mathematics, physics, and computer science.
+I'm an undergraduate student at **Youngstown State University** pursuing interests in mechanical engineering and philosophy, with a background in mathematics and computer science.
 
-* **Mathematics:** PDEs, harmonic analysis, probability & stochastic processes
-* **Physics:** Fluid dynamics, mathematical physics
-* **Computer Science:** Compilers, formal verification, scientific computing, ML systems
-* **Background:** Systems programming, reverse engineering, and low-level security
-* **Currently exploring:** Implementing typesafe LLM's onto edge devices as well as version control engines in video editing software
-* **Setup:** Windows 11 | Arch Linux + Hyprland
+My interests lie in understanding complex systems, both physical and abstract, through mathematical reasoning, computational methods, and philosophical inquiry.
 
-## Tech
+* **Engineering:** Fluid dynamics, aerodynamics, propulsion, computational fluid dynamics
+* **Mathematics:** Partial differential equations, harmonic analysis, dynamical systems, probability
+* **Philosophy:** Epistemology, political philosophy, ethics, philosophy of mind, formal logic
+* **Computer Science:** Compiler theory, formal verification, scientific computing, systems programming
+* **Background:** Low-level programming, reverse engineering, and software security
 
-**Languages:** C++ · C · Haskell · Lean 4 · Python · Go 
+## Current Projects
+
+* **[Lucile](https://lucile.studio)** — Co-founder and CEO. Building a professional video editing platform centered around version control, collaboration, and reproducibility.
+* **Sovereignty** — Developing a competitive geopolitical strategy game with emergent simulation and persistent ranked competition.
+* **Independent Research** — Exploring fluid dynamics, mathematical modeling, formal verification, and technological dependency networks.
+* **Philosophical Writing** — Developing independent works concerning political philosophy, epistemology, and human behavior.
+
+## Technical Background
+
+**Languages:** Rust · C++ · C · Haskell · Lean 4 · Python · Go
 
 **Tools:** LLVM · Git · LaTeX · Linux
 
-## Interests
+**Environment:** Windows 11 | Arch Linux + Hyprland
 
-Mathematics · Physics · Philosophy · Quantitative Finance · Writing · BJJ · Anime & Manga
+## Personal Interests
+
+Aviation · History · Political Theory · Quantitative Finance · Literature · BJJ · Anime & Manga
 
 ---
 
 <div align="center">
 
-"Mathematics is the queen of the sciences."
-— Carl Friedrich Gauss
+"The unexamined life is not worth living."
+— Socrates
 
 </div>
