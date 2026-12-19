@@ -24,6 +24,8 @@ My interests lie in understanding complex systems, both physical and abstract, t
 * **Computer Science:** Compiler theory, formal verification, scientific computing, systems programming
 * **Background:** Low-level programming, reverse engineering, and software security
 
+I also run a little YouTube channel where I post lectures, and research I have been doing check it out!! https://www.youtube.com/@jadinstitute
+
 ## Current Projects
 
 * **[Lucile](https://lucile.studio)** — Co-founder and CEO. Building a professional video editing platform centered around version control, collaboration, and reproducibility.
