@@ -47,7 +47,7 @@ Aviation · History · Political Theory · Quantitative Finance · Literature ·
 
 <div align="center">
 
-"The unexamined life is not worth living."
-— Socrates
+"To conquer fear is the beginning of wisdom."
+— Bertrand Russell
 
 </div>
