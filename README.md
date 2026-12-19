@@ -43,7 +43,7 @@ I also run a little YouTube channel where I post lectures, and research I have b
 
 ## Personal Interests
 
-Aviation · History · Political Theory · Quantitative Finance · Literature · BJJ · Anime & Manga
+Aviation · History · Political Theory · Quantitative Finance · Literature · BJJ · Anime & Manga · Snow Leopards 
 
 ---
 
